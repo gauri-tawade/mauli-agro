@@ -1,0 +1,6 @@
+{
+  "name": "Mauli Agro – Premium Turmeric Wholesale & Distribution",
+  "description": "Trusted wholesale supplier of farm-fresh, chemical-free Waigaon, Rajapuri, Salem, Alleppey & Lakadong turmeric from Hingoli, Maharashtra. Live APMC rates, bulk quotes & B2B supply.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

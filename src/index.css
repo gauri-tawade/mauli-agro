@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #FFFFFF;
+    --bg-cream: #FDFBF7;
+    --bg-sand: #F7F2E7;
+    --ink-primary: #3E2723;
+    --ink-secondary: #6D4C41;
+    --turmeric-gold: #F4C430;
+    --turmeric-deep: #EAA221;
+    --turmeric-ink: #8C5200;
+    --leaf-green: #2E7D32;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+    color: #3E2723;
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Mukta', system-ui, -apple-system, sans-serif;
+  }
+
+  html[lang="mr"],
+  html[lang="hi"] {
+    font-family: 'Noto Sans Devanagari', 'Mukta', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fraunces', 'Noto Sans Devanagari', 'Mukta', Georgia, serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes tickerScroll {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: tickerScroll 38s linear infinite;
+}
+
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
